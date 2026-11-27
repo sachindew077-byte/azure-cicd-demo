@@ -1,0 +1,11 @@
+
+{
+  "name": "azure-cicd-demo",
+  "version": "1.0.0",
+  "description": "My first Azure CI-CD learning application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js"
+  }
+}
